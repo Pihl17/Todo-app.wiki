@@ -196,7 +196,7 @@ The JSONDataHandler generates and uses two seperate JSON files: an UserPreferenc
 todos.json is the file that contains the list of todos, persisting them between application close and open.
 While UserPreference.json keeps track of the path to the todos.json file, so that the handler can find and load it again.
 
-Upon loading the list of todos from the json file, the JSONDataHandler keeps it as a local `ToDos` variable, so that it doesn't have to constantly load the list from the json file everytime its asked to find, update, or remove a single todo.
+Upon loading the list of todos from the json file, the JSONDataHandler keeps it as a local `ToDos` property, so that it doesn't have to constantly load the list from the json file everytime its asked to find, update, or remove a single todo.
 
 The JSONDataHandler saves additions, updates, and deletions of todos by completely overwriting the todos.json file with the new and current list of todos.
 
