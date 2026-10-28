@@ -4,6 +4,14 @@ Data management is structured with an outward facing IDataHandler interface, whi
 
 <img width="566" height="468" alt="DataHandlingInterface class" src="https://github.com/user-attachments/assets/0f7a862f-663a-452b-accd-5feafd040da9" />
 
+# Overview
+
+| Type | Description |
+| ---- | ----------- |
+| [IDataHandler](#idatahandler) | Interface for handling saving and loading of todos |
+| [DataQueryResult](#dataqueryresult) | Result class for reporting result of a data query operation |
+| [JSONDataHandler](#jsondatahandler) | Class for handling saving and loading of todos using JSON files |
+
 # IDataHandler
 
 ```C#
