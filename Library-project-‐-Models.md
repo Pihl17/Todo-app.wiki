@@ -15,11 +15,13 @@ The models only contain data and a few simple rules. They do not handle saving, 
 
 ---
 
+
 # ToDo
 
 A `ToDo` represents a single task.
 
 A repeating ToDo is still represented by a single ToDo object. The application does not create copies when a task repeats.
+
 
 ## Properties
 
@@ -36,3 +38,13 @@ A repeating ToDo is still represented by a single ToDo object. The application d
 | `Repeat` | `RepeatInterval` | Repeat pattern |
 | `Taglist` | `List<string>` | Tags assigned to the ToDo |
 | `Checklist` | `List<ChecklistItem>` | Checklist items |
+
+
+## Rules
+
+- A unique `Guid` is generated when the ToDo is created.
+- Priority values are automatically limited to the range 0-10.
+- The creation date is set automatically.
+- Status can only be changed through `MarkProgress()`.
+- Completion date is set automatically when status becomes `Done`.
+- Checklist and tag collections are initialized as empty lists and are never `null`.
