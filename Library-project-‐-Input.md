@@ -8,8 +8,42 @@ The InputManager is composed of the various [handlers](Library-project-‐-Handl
 
 # IInputHandling
 
+```C#
+public interface IInputHandling
+```
+
+## Summary
+
+Interface for the implementation of input calls from the frontend.
+
+## Methods
 
 
+
+***
 
 # InputManager
+
+```C#
+public class InputManager : IInputHandling
+```
+
+## Summary
+
+## Constructors
+
+## Properties
+
+| Name | Type | Description |
+| :--: | :--: | ----------- |
+| toDoHandler | [ToDoHandler](Library-project-‐-Handler#todohandler) | Handler for creating and changing todos |
+| dataHandler | [IDataHandler](Library-project-‐-Data#idatahandler) | Handler for saving and loading todos |
+| listSorter | [ToDoListSort](Library-project-‐-Handler#todolistsort) | Handler for sorting the todo list |
+| calendar | CalendarManager | Manager for handling calendar logic |
+| tagFilter | [TagFilter](Library-project-‐-Handler#tagfilter) | Handler for managing tags |
+
+
+## Methods
+
+
 
