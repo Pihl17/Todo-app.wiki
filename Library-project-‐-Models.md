@@ -85,3 +85,36 @@ Represents the progress of a ToDo.
 | `Done` | The task has been completed |
 
 ---
+
+## RepeatInterval
+
+Defines how often a ToDo repeats.
+
+### Values
+
+| Value | Meaning |
+|---------|---------|
+| `None` | Does not repeat |
+| `Daily` | Every day |
+| `Weekly` | Every seven days |
+| `Weekdays` | Monday to Friday |
+| `Monthly` | Once per month |
+| `Yearly` | Once per year |
+
+---
+
+## Testing
+
+The model classes are tested in the `ToDo App.Test` project.
+
+- `ToDoTests`
+- `ToDoChecklistTests`
+
+The tests verify:
+
+- Default values
+- Status handling
+- Checklist functionality
+- Priority limits
+- Tag handling
+- Core model behavior
