@@ -1,6 +1,6 @@
 # Data Management
 
-Data management is structured with an outward facing IDataHandler interface, which the InputManager calls to either get information or save changes to a todo. The general structured is visualised below:
+Data management is structured with an outward facing IDataHandler interface, which the InputManager calls to either get information or save changes to a todo. The general structure is visualised below:
 
 <img width="566" height="468" alt="DataHandlingInterface class" src="https://github.com/user-attachments/assets/0f7a862f-663a-452b-accd-5feafd040da9" />
 
