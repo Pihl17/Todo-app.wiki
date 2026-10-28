@@ -48,3 +48,14 @@ A repeating ToDo is still represented by a single ToDo object. The application d
 - Status can only be changed through `MarkProgress()`.
 - Completion date is set automatically when status becomes `Done`.
 - Checklist and tag collections are initialized as empty lists and are never `null`.
+
+
+## Methods
+
+| Method | Description |
+|----------|-------------|
+| `ToDo()` | Creates a new ToDo with default values |
+| `MarkProgress(ToDoStatus status)` | Updates the status and completion date |
+| `AddTag(string tag)` | Adds a tag if it does not already exist |
+
+
