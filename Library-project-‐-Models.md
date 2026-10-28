@@ -19,6 +19,59 @@ The models store the data used throughout the application and contain a small nu
 | `ToDoStatus` | The current status of a ToDo |
 | `RepeatInterval` | Defines how often a ToDo repeats |
 
+                <<enumeration>>
+                 ToDoStatus
+               ----------------
+                 NotDone
+                 InProgress
+                 Done
+
+                       ^
+                       |
+                 Status|
+                       |
++-----------------------------------+
+|               ToDo                |
++-----------------------------------+
+| Id : Guid                         |
+| Title : string                    |
+| Description : string              |
+| CreationDate : DateTime?          |
+| CompletionDate : DateTime?        |
+| Deadline : DateTime?              |
+| Priority : int                    |
+| Repeat : RepeatInterval           |
+| Taglist : List<string>            |
+| Checklist : List<ChecklistItem>   |
++-----------------------------------+
+| ToDo()                            |
+| MarkProgress()                    |
+| AddTag()                          |
++-----------------------------------+
+         ♦
+         |
+         | 0..*
+         |
++-------------------+
+|   ChecklistItem   |
++-------------------+
+| Description       |
+| IsDone            |
++-------------------+
+
+                       |
+                 Repeat|
+                       v
+
+             <<enumeration>>
+             RepeatInterval
+             ----------------
+             None
+             Daily
+             Weekly
+             Weekdays
+             Monthly
+             Yearly
 ---
 
 
