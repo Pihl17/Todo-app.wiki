@@ -12,6 +12,10 @@ Data management is structured with an outward facing IDataHandler interface, whi
 | [DataQueryResult](#dataqueryresult) | Result class for reporting result of a data query operation |
 | [JSONDataHandler](#jsondatahandler) | Class for handling saving and loading of todos using JSON files |
 
+
+
+
+
 # IDataHandler
 
 ```C#
@@ -34,16 +38,44 @@ Adds the todo to the list and saves it into the data-set.
 
 **Parameters**
 
-[ToDo](Library-project-‐-Models#todo) todo
+- [ToDo](Library-project-‐-Models#todo) todo
 
 The todo to be be saved to the data-set.
 
 **Returns**
 
-[DataQueryResult](#dataqueryresult)
+- [DataQueryResult](#dataqueryresult)
 
 DataQueryResult object that reports whether the operation was successful or not.
 Contains an exception if anything went wrong.
+
+
+
+### RemoveToDo Method
+
+```C#
+DataQueryResult RemoveTodo(Guid todoId)
+```
+
+Deletes the todo with the given Id from the data-set.
+
+**Parameters**
+
+- Guid todoId
+
+A guid value matching the id of the todo that should be deleted.
+
+**Returns**
+
+- [DataQueryResult](#dataqueryresult)
+
+DataQueryResult object that reports whether the operation was successful or not.
+Contains an exception if anything went wrong.
+
+
+
+
+
 
 
 # DataQueryResult
@@ -68,6 +100,10 @@ Data class used to report on the success or failure of a data handler operation.
 | :----: | :----: | ----------- |
 | IsSuccess | bool | Indicates whether the data query operation ended in a success or not |
 | Exception | Exception? | Variable containing any exception if one was thrown during the data query attempt, otherwise, it will be null |
+
+
+
+
 
 # JSONDataHandler
 
