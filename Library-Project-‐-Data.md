@@ -2,7 +2,7 @@
 
 Data management is structured with an outward facing IDataHandler interface, which the InputManager calls to either get information or save changes to a todo. The general structure is visualised below:
 
-<img width="566" height="468" alt="DataHandlingInterface class" src="https://github.com/user-attachments/assets/0f7a862f-663a-452b-accd-5feafd040da9" />
+<img width=auto height="468" alt="DataHandlingInterface class" src="https://github.com/user-attachments/assets/0f7a862f-663a-452b-accd-5feafd040da9" />
 
 # Overview
 
@@ -50,6 +50,7 @@ DataQueryResult object that reports whether the operation was successful or not.
 Contains an exception if anything went wrong.
 
 
+***
 
 ### RemoveToDo Method
 
@@ -73,6 +74,7 @@ DataQueryResult object that reports whether the operation was successful or not.
 Contains an exception if anything went wrong.
 
 
+***
 
 ### UpdateToDo Method
 
@@ -97,6 +99,7 @@ DataQueryResult object that reports whether the operation was successful or not.
 Contains an exception if anything went wrong.
 
 
+***
 
 ### LoadToDo Method
 
@@ -106,8 +109,26 @@ DataQueryResult LoadTodo(Guid todoId, out ToDo todo)
 
 Finds and returns a todo with a given id, if one exists. Otherwise, returns null.
 
+**Parameters**
+
+- Guid todoId
+
+the Id of the todo to find.
+
+- out [ToDo](Library-project-‐-Models#todo) todo
+
+Output variable for the ToDo that the data handler found in the data-set.
+If no todo was found, this value will be returned as null.
+
+**Returns**
+
+- [DataQueryResult](#dataqueryresult)
+
+DataQueryResult object that reports whether the operation was successful or not.
+Contains an exception if anything went wrong.
 
 
+***
 
 ### LoadToDoList Method
 
@@ -115,7 +136,20 @@ Finds and returns a todo with a given id, if one exists. Otherwise, returns null
 DataQueryResult LoadTodoList(out List<ToDo> todoList)
 ```
 
+Loads and returns the complete list of todos saved in the data-set.
 
+**Parameter**
+
+- out List<[ToDo](Library-project-‐-Models#todo)> todoList
+
+Output variable for the list of todos that the data handler loads.
+
+**Returns**
+
+- [DataQueryResult](#dataqueryresult)
+
+DataQueryResult object that reports whether the operation was successful or not.
+Contains an exception if anything went wrong.
 
 
 
