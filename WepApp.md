@@ -1,5 +1,5 @@
 ## App Building
-The web uses the standard build setup for Razor Pages.<br/>
+The web app uses the standard build setup for Razor Pages.<br/>
 The only exception is the addition of an IInputHandling as a singleton service through dependency injection<br/>
 so it would be available across the entire web application.
 
