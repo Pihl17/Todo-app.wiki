@@ -184,13 +184,79 @@ Data class used to report on the success or failure of a data handler operation.
 
 # JSONDataHandler
 
+```C#
+public class JSONDataHandler : IDataHandler
+```
+
 ## Summary
+
+Data handler class that handles the saving and loading of todos using JSON files.
+
+The JSONDataHandler generates and uses two seperate JSON files: an UserPreference.json and a todos.json.
+todos.json is the file that contains the list of todos, persisting them between application close and open.
+While UserPreference.json keeps track of the path to the todos.json file, so that the handler can find and load it again.
+
+Upon loading the list of todos from the json file, the JSONDataHandler keeps it as a local `ToDos` variable, so that it doesn't have to constantly load the list from the json file everytime its asked to find, update, or remove a single todo.
+
+The JSONDataHandler saves additions, updates, and deletions of todos by completely overwriting the todos.json file with the new and current list of todos.
 
 ## Constructors
 
+| Name | Description |
+| ---- | ----------- |
+| `JSONDataHandler()` | Default constructor |
+
 ## Properties
+
+| Name | Type | Description |
+| :----: | :----: | ----------- |
+| ToDos | List<[ToDo](Library-project-‐-Models#todo)> | internally kept list of todo, created when the list is first loaded and updated as todos are updated on it. |
+| Path | string | Path to the JSON file containing the saved todo list. |
+| UserPreferences | string | Path to the JSON file for user preferences. |
 
 ## Methods
 
+### SelectSavePath Method
+
+```C#
+public void SelectSavePath(string newpath)
+```
+
+Changes the Path variable to the newpath location, and moves the todo list JSON file to the new location.
+
+**Parameters**
+
+- string newpath
+
+The new path that the saved todo list file should be moved to.
+
+
+***
+
+### GetPath Method
+
+```C#
+public void GetPath()
+```
+
+Gets the JSONDataHandler object to read the path to the todo list JSON file from the user preference file.
+If the user preference file doesn't exist, then a new one is generated with the current or default path.
+
+
+***
+
+### UpdateList Method
+
+```C#
+public void UpdateList(List<ToDo> list)
+```
+
+Overwrites the current todo list file with the given list of todos, thereby saving the current state of the todo list.
+
+**Parameters**
+
+-  List<[ToDo](Library-project-‐-Models#todo)> list
+
+The list of todos to overwrite the save file with.
 
 
