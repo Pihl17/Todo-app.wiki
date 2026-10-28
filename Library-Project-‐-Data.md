@@ -34,7 +34,7 @@ Adds the todo to the list and saves it into the data-set.
 
 ##### Parameters
 
-[ToDo](Library_project_‐_Models#todo) todo
+[ToDo](Library-project-‐-Models#todo) todo
 
 The todo to be be saved to the data-set.
 
