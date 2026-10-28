@@ -24,6 +24,26 @@ Interface for data handler classes, which are used to load and save todos for st
 
 ## Methods
 
+#### AddTodo Method
+
+```C#
+DataQueryResult AddTodo(ToDo todo)
+```
+
+Adds the todo to the list and saves it into the data-set.
+
+##### Parameters
+
+[ToDo](Library_project_‐_Models#todo) todo
+
+The todo to be be saved to the data-set.
+
+##### Returns
+
+[DataQueryResult](#dataqueryresult)
+
+DataQueryResult object that reports whether the operation was successful or not.
+Contains an exception if anything went wrong.
 
 
 # DataQueryResult
