@@ -74,6 +74,48 @@ Contains an exception if anything went wrong.
 
 
 
+### UpdateToDo Method
+
+```C#
+DataQueryResult UpdateTodo(ToDo updatedTodo)
+```
+
+Updates all of a todo's values to match that of the given updatedTodo. 
+The todo that gets updated is the one that has a matching Id to the updatedTodo argument.
+
+**Parameters**
+
+- [ToDo](Library-project-‐-Models#todo) updatedTodo
+
+The new, updated todo that the data-set should be updated with. It's id is used to determine and find which todo to update in the data.
+
+**Returns**
+
+- [DataQueryResult](#dataqueryresult)
+
+DataQueryResult object that reports whether the operation was successful or not.
+Contains an exception if anything went wrong.
+
+
+
+### LoadToDo Method
+
+```C#
+DataQueryResult LoadTodo(Guid todoId, out ToDo todo)
+```
+
+Finds and returns a todo with a given id, if one exists. Otherwise, returns null.
+
+
+
+
+### LoadToDoList Method
+
+```C#
+DataQueryResult LoadTodoList(out List<ToDo> todoList)
+```
+
+
 
 
 
