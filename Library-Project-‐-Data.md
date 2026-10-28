@@ -190,7 +190,7 @@ public class JSONDataHandler : IDataHandler
 
 ## Summary
 
-Data handler class that handles the saving and loading of todos using JSON files.
+Data handler class that handles the saving and loading of todos using JSON files. Implements the [IDataHandler interface](#idatahandler).
 
 The JSONDataHandler generates and uses two seperate JSON files: an UserPreference.json and a todos.json.
 todos.json is the file that contains the list of todos, persisting them between application close and open.
