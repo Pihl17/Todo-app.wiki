@@ -1,8 +1,14 @@
 # Models
 
-The models are the data of the application. They are located in the `Models` folder in `ToDo App.Library` and use the namespace `ToDo_App.Library.Models`.
+The model classes represent the application's data structures.
 
-The models only contain data and a few simple rules. They do not handle saving, sorting, filtering or user interface functionality.
+They are located in the `Models` folder in `ToDo App.Library` and use the namespace:
+
+```csharp
+ToDo_App.Library.Models
+```
+
+The models store the data used throughout the application and contain a small number of validation rules. They do not handle saving, sorting, filtering, calendar functionality or user interface behavior.
 
 ## Overview
 
@@ -42,12 +48,55 @@ A repeating ToDo is still represented by a single ToDo object. The application d
 
 ## Rules
 
-- A unique `Guid` is generated when the ToDo is created.
-- Priority values are automatically limited to the range 0-10.
-- The creation date is set automatically.
-- Status can only be changed through `MarkProgress()`.
-- Completion date is set automatically when status becomes `Done`.
-- Checklist and tag collections are initialized as empty lists and are never `null`.
+### Unique identifier
+
+Each ToDo automatically receives a unique `Guid` when it is created.
+
+### Priority limits
+
+Priority values are limited to the range `0–10`.
+
+Examples:
+
+```csharp
+Priority = -3  // becomes 0
+Priority = 15  // becomes 10
+```
+
+No exception is thrown.
+
+### Automatic creation date
+
+The constructor automatically sets the creation date.
+
+### Status changes
+
+The `Status` property has a private setter and can only be modified through:
+
+```csharp
+MarkProgress(ToDoStatus status)
+```
+
+### Completion date
+
+When status changes to:
+
+```csharp
+ToDoStatus.Done
+```
+
+the completion date is automatically set.
+
+### Collections
+
+`Checklist` and `Taglist` are always initialized and are never `null`.
+
+---
+
+> [!IMPORTANT]
+> In the application, ToDos should normally be created and modified through `InputManager`, which ensures that changes are validated and saved correctly.
+
+---
 
 
 ## Methods
@@ -103,6 +152,23 @@ Defines how often a ToDo repeats.
 
 ---
 
+# Design Principles
+
+The model classes are intentionally simple.
+
+They:
+
+- Store application data
+- Contain basic validation rules
+- Do not handle data persistence
+- Do not perform sorting or filtering
+- Do not interact with the user interface
+- Do not contain calendar logic
+
+Business logic is implemented in the Handler, Calendar, Data and Input layers.
+
+---
+
 ## Testing
 
 The model classes are tested in the `ToDo App.Test` project.
@@ -118,3 +184,13 @@ The tests verify:
 - Priority limits
 - Tag handling
 - Core model behavior
+
+---
+
+# Related Documentation
+
+- Input
+- Handler
+- Calendar
+- Data
+- Test Project
