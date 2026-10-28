@@ -23,6 +23,14 @@ The handlers operate on the model classes and implement the rules used by both t
 
 ---
 
+# UML Diagram
+
+**Diagram here?**
+
+The user interfaces communicate with the handlers through `InputManager`.
+
+---
+
 # ToDoHandler
 
 The `ToDoHandler` class is responsible for creating and modifying ToDos.
