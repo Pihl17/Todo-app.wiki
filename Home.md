@@ -18,6 +18,8 @@ Data
 
 - JSONDataHandler 
 
+- DataQueryResult
+
 Handler 
 
 - ToDoHandler 
