@@ -59,3 +59,29 @@ A repeating ToDo is still represented by a single ToDo object. The application d
 | `AddTag(string tag)` | Adds a tag if it does not already exist |
 
 
+## ChecklistItem
+
+Represents a single checklist item.
+
+### Properties
+
+| Property | Type | Description |
+|-----------|--------|-------------|
+| `Description` | `string` | Description of the task |
+| `IsDone` | `bool` | Indicates whether the item is completed |
+
+---
+
+## ToDoStatus
+
+Represents the progress of a ToDo.
+
+### Values
+
+| Value | Meaning |
+|---------|---------|
+| `NotDone` | The task has not been started |
+| `InProgress` | The task is currently being worked on |
+| `Done` | The task has been completed |
+
+---
