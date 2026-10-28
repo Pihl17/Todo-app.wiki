@@ -2,7 +2,7 @@
 
 Data management is structured with an outward facing IDataHandler interface, which the InputManager calls to either get information or save changes to a todo. The general structure is visualised below:
 
-<img width=auto height="468" alt="DataHandlingInterface class" src="https://github.com/user-attachments/assets/0f7a862f-663a-452b-accd-5feafd040da9" />
+<img width=auto height="473" alt="DataHandlingInterface class" src="https://github.com/user-attachments/assets/5725a398-a2d5-41e9-a78f-90fffee45f46" />
 
 # Overview
 
@@ -11,6 +11,7 @@ Data management is structured with an outward facing IDataHandler interface, whi
 | [IDataHandler](#idatahandler) | Interface for handling saving and loading of todos |
 | [DataQueryResult](#dataqueryresult) | Result class for reporting result of a data query operation |
 | [JSONDataHandler](#jsondatahandler) | Class for handling saving and loading of todos using JSON files |
+
 
 
 
