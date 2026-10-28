@@ -152,7 +152,7 @@ DataQueryResult object that reports whether the operation was successful or not.
 Contains an exception if anything went wrong.
 
 
-
+***
 
 # DataQueryResult
 
