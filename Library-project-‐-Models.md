@@ -20,3 +20,19 @@ The models only contain data and a few simple rules. They do not handle saving, 
 A `ToDo` represents a single task.
 
 A repeating ToDo is still represented by a single ToDo object. The application does not create copies when a task repeats.
+
+## Properties
+
+| Property | Type | Description |
+|-----------|-------|-------------|
+| `Id` | `Guid` | Unique identifier |
+| `Title` | `string` | Title of the ToDo |
+| `Description` | `string` | Additional information |
+| `CreationDate` | `DateTime?` | Creation timestamp |
+| `CompletionDate` | `DateTime?` | Completion timestamp |
+| `Deadline` | `DateTime?` | Optional deadline |
+| `Status` | `ToDoStatus` | Current status |
+| `Priority` | `int` | Priority between 0 and 10 |
+| `Repeat` | `RepeatInterval` | Repeat pattern |
+| `Taglist` | `List<string>` | Tags assigned to the ToDo |
+| `Checklist` | `List<ChecklistItem>` | Checklist items |
