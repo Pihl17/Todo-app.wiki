@@ -14,3 +14,9 @@ The models only contain data and a few simple rules. They do not handle saving, 
 | `RepeatInterval` | Defines how often a ToDo repeats |
 
 ---
+
+# ToDo
+
+A `ToDo` represents a single task.
+
+A repeating ToDo is still represented by a single ToDo object. The application does not create copies when a task repeats.
