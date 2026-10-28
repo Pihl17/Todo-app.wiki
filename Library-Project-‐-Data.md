@@ -1,1 +1,51 @@
-Data
+# Data Management
+
+Data management is structured with an outward facing IDataHandler interface, which the InputManager calls to either get information or save changes to a todo. The general structured is visualised below:
+
+<img width="566" height="468" alt="DataHandlingInterface class" src="https://github.com/user-attachments/assets/0f7a862f-663a-452b-accd-5feafd040da9" />
+
+# IDataHandler
+
+## Summary 
+
+
+
+## Methods
+
+
+
+# DataQueryResult
+
+```C#
+public class DataQueryResult
+```
+
+## Summary
+
+Data class used to report on the success or failure of a data handler operation.
+
+## Constructors
+
+| Name | Description |
+| ---- | ----------- |
+| `DataQueryResult(bool isSuccess, Exception? exception = null)` | Creates a DataQueryResult object reporting the success of the operation, with the option for reporting an exception |
+
+## Properties
+
+| Name | Type | Description |
+| :----: | :----: | ----------- |
+| IsSuccess | bool | Indicates whether the data query operation ended in a success or not |
+| Exception | Exception? | Variable containing any exception if one was thrown during the data query attempt, otherwise, it will be null |
+
+# JSONDAtaHandler
+
+## Summary
+
+## Constructors
+
+## Properties
+
+## Methods
+
+
+
