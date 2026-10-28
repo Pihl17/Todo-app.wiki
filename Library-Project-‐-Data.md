@@ -41,7 +41,7 @@ Data class used to report on the success or failure of a data handler operation.
 | IsSuccess | bool | Indicates whether the data query operation ended in a success or not |
 | Exception | Exception? | Variable containing any exception if one was thrown during the data query attempt, otherwise, it will be null |
 
-# JSONDAtaHandler
+# JSONDataHandler
 
 ## Summary
 
