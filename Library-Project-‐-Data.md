@@ -6,9 +6,13 @@ Data management is structured with an outward facing IDataHandler interface, whi
 
 # IDataHandler
 
+```C#
+public interface IDataHandler
+```
+
 ## Summary 
 
-
+Interface for data handler classes, which are used to load and save todos for storage.
 
 ## Methods
 
