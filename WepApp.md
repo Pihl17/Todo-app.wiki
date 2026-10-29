@@ -5,6 +5,8 @@ so it would be available across the entire web application.
 
 ## Routing
 ### Pages for specific todoes
+
+## C# HTML split
 ## Todo deletion
 ## Page setup
 <img width="566" height=auto alt="PageSetup" src="https://github.com/user-attachments/assets/9379d7f4-48ab-4219-9f64-ef12fd92f4d7" />
