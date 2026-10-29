@@ -230,6 +230,10 @@ public class InputManager : IInputHandling
 
 ## Constructors
 
+| Name | Description |
+| ---- | ----------- |
+| `InputManager(ToDoHandler toDoHandler, IDataHandler dataHandler, ToDoListSort toDoListSort, TagFilter tagFilter, CalendarManager calendar)` | Constructs the InputManager with all its composite components and dependencies. |
+
 ## Properties
 
 | Name | Type | Description |
@@ -242,6 +246,27 @@ public class InputManager : IInputHandling
 
 
 ## Methods
+
+### GetSelectedMonth Method
+
+```C#
+public DateTime GetSelectedMonth()
+```
+
+
+
+***
+
+### SetSelectedMonth Method
+
+```C#
+public void SetSelectedMonth(DateTime dt)
+```
+
+
+
+
+
 
 
 
