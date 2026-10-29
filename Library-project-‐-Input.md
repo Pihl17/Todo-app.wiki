@@ -369,10 +369,10 @@ public class InputManager : IInputHandling
 
 ## Summary
 
-Input management class responsible for handling all input calls from the frontend. 
+Input management class responsible for handling all input calls from the frontend, functioning as a middle layer between the frontend logic and the backend business logic.
 Implements the [IInputHandling interface](#iinputhandling).
 
-The InputManager is a composite object containing the different handler and manager classes that it uses to perform the necessary operations when needed.
+The InputManager is a composite object containing the different handler and manager classes that it uses to perform the necessary operations.
 
 ## Constructors
 
