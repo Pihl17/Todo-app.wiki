@@ -14,6 +14,10 @@ By default, Razor Pages uses the file name and its location in the Pages folder 
 | /Pages/Store/Index.cshtml | /Store or /Store/Index|
 
 However, you can also make use of the @Page directive to easily modify the route template of a page.<br/>
+We made use of this to:
+1.	Create pathing
+2.	Set id parameter we could use to get down Todos from the backend
+
 
 ## C# HTML split
 ### OnGet
