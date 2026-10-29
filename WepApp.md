@@ -7,6 +7,9 @@ so it would be available across the entire web application.
 ### Pages for specific todoes
 
 ## C# HTML split
+### OnGet
+### OnPost
+
 ## Todo handling and presentation
 ### Creation
 ### Reading
