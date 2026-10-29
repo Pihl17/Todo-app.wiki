@@ -8,22 +8,28 @@ Before you can build or test the project, you will first need to clone it to a l
 
 ## Testing the solution
 
-To run the test suite on the application, first open up a command prompt, then run the following command in it:\
-`dotnet test "<path to solution folder>"` \
+To run the test suite on the application, first open up a command prompt, then run the following command in it:
+
+`dotnet test "<path to solution folder>"`
+
 Where `<path to project folder>` is the path to the cloned solution folder. Quotation marks will be unnecessary if there are no spaces in the path.
 
 ## Building the executable for the WinForms UI
 
-To build the project and executable file for the WinForms UI, first open up a command prompt, then run the following command in it:\
-`dotnet build "<path to solution folder>\ToDo App.WindowsApp" --output "<output folder path>"` \
+To build the project and executable file for the WinForms UI, first open up a command prompt, then run the following command in it:
+
+`dotnet build "<path to solution folder>\ToDo App.WindowsApp" --output "<output folder path>"`
+
 Where `<path to project folder>` is the path to the cloned solution folder, and is the same path as used to test the project above.
 `<output folder path>` is the path to the folder where you want the build to be put into.
 Quotation marks will be unnecessary for the output path if there are no spaces in the path.
 
 ## Building the executable for the Webside UI
 
-To build the project and executable file for the Webside UI, first open up a command prompt, then run the following command in it:\
-`dotnet build "<path to solution folder>\ToDo App.WebApp" --output "<output folder path>"` \
+To build the project and executable file for the Webside UI, first open up a command prompt, then run the following command in it:
+
+`dotnet build "<path to solution folder>\ToDo App.WebApp" --output "<output folder path>"`
+
 Where `<path to project folder>` is the path to the cloned solution folder, and is the same path as used to test the project above.
 `<output folder path>` is the path to the folder where you want the build to be put into.
 Quotation marks will be unnecessary for the output path if there are no spaces in the path.
