@@ -14,8 +14,7 @@ public interface IInputHandling
 
 ## Summary
 
-Interface for the implementation of input calls from the frontend.
-
+Interface for the implementation of input calls from the frontend.\
 The implementing class will be responsible for handling the various user inputs that the frontend sends, including calls to create, update, or delete todos as well as getting todos based on different parameters.
 
 ## Methods
@@ -42,6 +41,9 @@ List of the user's current todos.
 ```C#
 ToDo? GetToDo(Guid toDoId)
 ```
+
+
+
 
 
 
