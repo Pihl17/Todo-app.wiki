@@ -17,8 +17,8 @@ so it would be available across the entire web application.
 ### Deletion
 The deletion process happens over two steps
 #### Backend deletion
-First we send a post reqest where we find the todo and then delete it. 
+First, we send a post request where we find the Todo and then delete it.
 #### Page deletion
-if the first step sucssedes we then remove the elment from the UI so we dont have to reload the page.
+If the first step succeeds, we then remove the element from the UI, so we don’t have to reload the page.
 ## Page setup
 <img width="566" height=auto alt="PageSetup" src="https://github.com/user-attachments/assets/9379d7f4-48ab-4219-9f64-ef12fd92f4d7" />
