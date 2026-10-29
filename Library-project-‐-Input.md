@@ -394,6 +394,13 @@ public class InputManager : IInputHandling
 public DateTime GetSelectedMonth()
 ```
 
+Gets and returns the current selected month from the calendar.
+
+**Returns**
+
+- DateTime
+
+A DateTime struct representing the currently selected month in the calendar.
 
 
 ***
@@ -404,10 +411,10 @@ public DateTime GetSelectedMonth()
 public void SetSelectedMonth(DateTime dt)
 ```
 
+Sets the calendar's selected month to the given DateTime value.
 
+**Parameters**
 
+- DateTime dt
 
-
-
-
-
+A DateTime value representing the month to change to.
