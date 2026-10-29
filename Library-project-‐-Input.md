@@ -62,7 +62,7 @@ The todo with the matching Id, or null if no todo could be found.
 ### GetToDosInGivenMonth Method
 
 ```C#
-public List<CalendarDay> GetToDosInGivenMonth()
+List<CalendarDay> GetToDosInGivenMonth()
 ```
 
 Gets and returns the todos that have a deadline or repeats on the currently set month
@@ -79,9 +79,22 @@ A list of CalendarDay objects, each containing a day of the month and then a lis
 ### GetToDosOnDate Method
 
 ```C#
-public List<ToDo> GetToDosOnDate(DateTime date)
+List<ToDo> GetToDosOnDate(DateTime date)
 ```
 
+Gets and returns the todos that are either due or repeats on a given day
+
+**Parameters**
+
+- DateTime date
+
+DateTime struct defining the day to find todos for
+
+**Returns**
+
+- List<[ToDo](Library-project-‐-Models#todo)>
+
+A list of all the todos that have a deadline or repeats on the given day
 
 
 ***
@@ -148,6 +161,59 @@ ToDo? UpdateToDo(Guid toDoId, string? title = null, string? description = null,
         List<ChecklistItem>? checklist = null, int? priority = null, List<string>? tags = null, bool removeDeadline = false)
 ```
 
+Finds the todo with the given toDoId and updates its variables with the non-null values given.\
+All the variables are optional, so only the relevant values needs to be set and included in the method call.
+
+**Parameters**
+
+- Guid toDoId
+
+The id of the todo that should be updated.\
+Only required parameter of this method.
+
+- string? title
+
+The new title to set.
+
+- string? description
+
+The new description to set.
+
+- DateTime? deadline
+
+The new deadline to set.\
+Will be ignored if the removeDeadline parameter is set to true.
+
+- [ToDoStatus](Library-project-‐-Models#todostatus)? status
+
+The new status to set.
+
+- [RepeatInterval](Library-project-‐-Models#repeatinterval)? repeat
+
+The new repeat interval to set.
+
+- List<[ChecklistItem](Library-project-‐-Models#checklistitem)>? checklist
+
+The new list of ChecklistItems which overrides the current one.
+
+- int? priority
+
+The new priority to set.
+
+- List<string>? tags
+
+The new list of tags which overrides the current set of tags.
+
+- bool removeDeadline
+
+Denotes whether the deadline should be removed and set to null or not.\
+If set to true, the deadline parameter will be ignored.
+
+**Returns**
+
+- [ToDo](Library-project-‐-Models#todo)?
+
+The newly updated todo, or null if the todo no longer exists.
 
 
 ***
@@ -158,6 +224,13 @@ ToDo? UpdateToDo(Guid toDoId, string? title = null, string? description = null,
 void DeleteToDo(ToDo todo)
 ```
 
+Deletes the todo and removes it from the todo list.
+
+*Parameters*
+
+- [ToDo](Library-project-‐-Models#todo) todo
+
+The todo to delete.
 
 
 ***
@@ -168,62 +241,102 @@ void DeleteToDo(ToDo todo)
 List<string> GetAllTags()
 ```
 
+Gets all unique tags that are present in the todos.
+
+**Returns**
+
+- List<string>
+
+A list of the tags that currently exists on the todos.
+
 
 ***
 
 ### InitializeSelectedMonth Method
 
 ```C#
-public void InitializeSelectedMonth()
+void InitializeSelectedMonth()
 ```
+
+Initializes the Calendar's selected month.
+
 
 ***
 
 ### GetSelectedMonthString Method
 
 ```C#
-public string GetSelectedMonthString()
+string GetSelectedMonthString()
 ```
+
+Gets and returns the calendar's current selectedMonthString
+
+**Returns**
+
+- string
+
+String that represents the currently selected month.
+
 
 ***
 
 ### NextMonth Method
 
 ```C#
-public void NextMonth()
+void NextMonth()
 ```
+
+Updates the calendar's selected month to the next month.
+
 
 ***
 
 ### PreviousMonth Method
 
 ```C#
-public void PreviousMonth()
+void PreviousMonth()
 ```
+
+Updates the calendar's selected month to the previous month.
+
 
 ***
 
 ### NextYear Method
 
 ```C#
-public void NextYear()
+void NextYear()
 ```
+
+Updates the calendar's selected month to 12 months ahead, thereby shifting it to the next year.
+
 
 ***
 
 ### PreviousYear Method
 
 ```C#
-public void PreviousYear()
+void PreviousYear()
 ```
+
+Updates the calendar's selected month to 12 months earlier, thereby shifting it to the previous year.
+
 
 ***
 
 ### ChangeToMonth Method
 
 ```C#
-public void ChangeToMonth(int m)
+void ChangeToMonth(int m)
 ```
+
+Updates the calendar's selected month to a specific month.
+
+**Parameters**
+
+- int m
+
+The month to change to.
 
 
 ***
@@ -233,6 +346,15 @@ public void ChangeToMonth(int m)
 ```C#
 void SetNewSavePath(string path)
 ```
+
+Sets a new filepath for the system to save the todo list to.\
+Only relevant for file-based data management components, like the [JSONDataHandler](Library-project-‐-Data#jsondatahandler).
+
+**Parameters**
+
+- string path
+
+the new folder path for the system to save the todo to.
 
 
 
