@@ -42,9 +42,19 @@ List of the user's current todos.
 ToDo? GetToDo(Guid toDoId)
 ```
 
+Gets and returns the todo that has a matching Id, or null if no such todo could be found.
 
+**Parameters**
 
+- Guid toDoId
 
+Id of the todo to search for.
+
+**Returns**
+
+- ToDo?
+
+The todo with the matching Id, or null if no todo could be found.
 
 
 ***
@@ -55,6 +65,13 @@ ToDo? GetToDo(Guid toDoId)
 public List<CalendarDay> GetToDosInGivenMonth()
 ```
 
+Gets and returns the todos that have a deadline or repeats on the currently set month
+
+**Returns**
+
+- List<[CalendarDay](Library-project-‐-Calendar#calendarday)>
+
+A list of CalendarDay objects, each containing a day of the month and then a list of the todos that have either a deadline or repeats on that day
 
 
 ***
