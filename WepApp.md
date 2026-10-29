@@ -13,7 +13,7 @@ By default, Razor Pages uses the file name and its location in the Pages folder 
 | /Pages/Store/Contact.cshtml | /Store/Contact |
 | /Pages/Store/Index.cshtml | /Store or /Store/Index|
 
-### Pages for specific todoes
+However, you can also make use of the @Page directive to easily modify the route template of a page.<br/>
 
 ## C# HTML split
 ### OnGet
