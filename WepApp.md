@@ -4,8 +4,14 @@ The only exception is the addition of an IInputHandling as a singleton service t
 so it would be available across the entire web application.
 
 ## Routing
-Routing in Razor Pages is done by matching URLs to file paths, starting from the root Razor Pages folder, which is named Pages by default.
+Routing in Razor Pages is done by matching URLs to file paths, starting from the root Razor Pages folder, which is named Pages by default.<br/>
 By default, Razor Pages uses the file name and its location in the Pages folder to determine the pages routing:
+| File name and path| matching URL|
+|---------|---------------|
+| /Pages/Index.cshtml | / or /Index |
+| /Pages/Contact.cshtml | /Contact |
+| /Pages/Store/Contact.cshtml | /Store/Contact |
+| /Pages/Store/Index.cshtml | /Store or /Store/Index|
 
 ### Pages for specific todoes
 
