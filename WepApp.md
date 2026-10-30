@@ -15,20 +15,30 @@ By default, Razor Pages uses the file name and its location in the Pages folder 
 
 However, you can also make use of the @Page directive to easily modify the route template of a page.<br/>
 We made use of this to:
-1.	Create pathing
-2.	Set id parameter we could use to get down Todos from the backend
-
+1. Create pathing.
+2. Set id parameter we then used to get Todos from the backend.
 
 ## C# HTML split
-### OnGet
-### OnPost
+In our setup for the web app, we made sure to make a clear cut between the cshtml<br/>
+pages and their page models, which was done so:
+1. That the frontend would only ever read the content of the model and never itself directly edit it.
+2. That all communication to the backend only happened through Razor pages handler methods.
+
+### Handler methods
+Handler methods in Razor Pages are methods that are automatically executed as a result of a matching HTTP request.
+#### OnGet
+
+#### OnPost
 
 ## Todo handling and presentation
 ### Creation
+
 ### Reading
+
 ### Updating
+
 ### Deletion
-The deletion process happens over two steps
+The deletion process happens over two steps.
 #### Backend deletion
 First, we send a post request where we find the Todo and then delete it.
 #### Page deletion
