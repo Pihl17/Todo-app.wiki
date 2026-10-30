@@ -21,22 +21,27 @@ We made use of this to:
 ## C# HTML split
 In our setup for the web app, we made sure to make a clear cut between the cshtml<br/>
 pages and their page models, which was done so:
-1. That the frontend would only ever read the content of the model and never itself directly edit it.
+1. That the frontend would only ever read the content of the model and never directly edit it.
 2. That all communication to the backend only happened through Razor pages handler methods.
 
 ### Handler methods
 Handler methods in Razor Pages are methods that are automatically executed as a result of a matching HTTP request.
 #### OnGet
-
+Runs on the initial HTTP GET request for the page used for:
+* Getting specific Todos.
 #### OnPost
+Runs when a HTTP POST request is made, used for:
+* Posting Todos.
+* Updating Todos.
+* Deleting Todos.
 
 ## Todo handling and presentation
 ### Creation
-
+On post request send the form data to the backend before redirecting back to the todoes page
 ### Reading
-
+On get request or Model setup get data from the backend and set it to a Todo or a list of Todos
 ### Updating
-
+On post request send form data to backend and before redirect back to the todoes page.
 ### Deletion
 The deletion process happens over two steps.
 #### Backend deletion
